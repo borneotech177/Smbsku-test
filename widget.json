@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "word": "ngape",
+      "meaning": "kenapa",
+      "example": "Ngape dak datang tadi?",
+      "quote": "Dak ade rotan, akar pun jadi."
+    }
+  ],
+  "fallback": [
+    {
+      "word": "ngape",
+      "meaning": "kenapa",
+      "example": "Ngape dak datang tadi?",
+      "quote": "Dak ade rotan, akar pun jadi."
+    },
+    {
+      "word": "kitak",
+      "meaning": "kamu",
+      "example": "",
+      "quote": ""
+    }
+  ],
+  "baliho": {
+    "active": true,
+    "title": "Nama usaha atau promo",
+    "text": "Teks baliho satu baris",
+    "url": "https://example.com",
+    "start": "2026-11-01",
+    "end": "2026-12-31"
+  }
+}
